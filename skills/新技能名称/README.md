@@ -1,4 +1,5 @@
-![中文插件管家](plugins/chinese-plugin-manager/assets/hero.png)
+![Uploading exec-2d84407a-df86-406e-996c-dfbbaddd2d2b.png…]()
+
 
 # 中文插件管家
 
